@@ -1,0 +1,26 @@
+# Virtual env
+.venv/
+venv/
+
+# IDE configs
+.idea/
+.vscode/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+
+# SQLite DB
+*.db
+
+# Environment files
+.env
+*.env
+
+# Build / dist
+build/
+dist/
+*.egg-info/
